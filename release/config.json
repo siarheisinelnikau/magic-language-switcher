@@ -1,0 +1,12 @@
+{
+  "repository": "siarheisinelnikau/magic-language-switcher",
+  "product": "MagicLanguageSwitcher",
+  "kind": "desktop",
+  "assets": [
+    {
+      "name": "MagicLanguageSwitcher-v{version}.exe"
+    }
+  ],
+  "notices": false,
+  "checksum_aliases": []
+}
